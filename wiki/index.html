@@ -298,7 +298,7 @@ const P = [
 <tbody>
 <tr><td>Barre latérale, en haut</td><td>Nouvelle conversation et recherche.</td></tr>
 <tr><td>Barre latérale, au milieu</td><td>Vos dossiers, vos conversations récentes, vos notes et vos canaux.</td></tr>
-<tr><td>Boîte de réception, dans la barre latérale</td><td>Commentaires, mentions, réponses, automatisations en échec et événements à venir, avec le nombre de non-lus.</td></tr>
+<tr><td>Boîte de réception : icône de cloche, en haut de la barre latérale</td><td>Commentaires, mentions, réponses, automatisations en échec et événements à venir, avec le nombre de non-lus.</td></tr>
 <tr><td>Menu utilisateur, en bas à gauche</td><td>Calendrier, Automatisations, Paramètres et déconnexion.</td></tr>
 <tr><td>Zone de saisie</td><td>Votre message, le bouton <strong>+</strong> pour joindre des fichiers, des notes ou une autre conversation.</td></tr>
 <tr><td>Menu du modèle, à côté de la zone de saisie</td><td><strong>Contrôles</strong> : fichiers de la conversation, instructions et paramètres.</td></tr>
@@ -311,7 +311,6 @@ const P = [
 <tr><td>Boîte de réception</td><td>Inbox</td></tr>
 <tr><td>Onglets</td><td>Tabs</td></tr>
 <tr><td>Commentaires</td><td>Comments</td></tr>
-<tr><td>Comparer le texte</td><td>Compare text</td></tr>
 <tr><td>Écran partagé</td><td>Split screen</td></tr>
 <tr><td>Copie seule / Réponses autorisées</td><td>Clone only / Allow replies</td></tr>
 <tr><td>Mentions uniquement</td><td>Mentions only</td></tr>
@@ -441,7 +440,7 @@ const P = [
   body: `
 <h2>Joindre un fichier</h2>
 <ol>
-<li>Cliquez sur <strong>+</strong> dans la zone de saisie, puis sur <strong>Joindre des fichiers</strong>. Vous pouvez aussi glisser le fichier dans la conversation.</li>
+<li>Cliquez sur <strong>+</strong> dans la zone de saisie, puis sur <strong>Téléverser des fichiers</strong>. Vous pouvez aussi glisser le fichier dans la conversation.</li>
 <li>Attendez la fin du traitement du fichier.</li>
 <li>Écrivez votre demande et envoyez.</li>
 </ol>
@@ -507,7 +506,7 @@ const P = [
 <h2>Améliorer un texte avec l'agent</h2>
 <p>Sélectionnez un passage et choisissez <strong>Améliorer</strong> pour le reformuler ou le développer. Le panneau de discussion de la note permet aussi d'échanger avec l'agent sur son contenu. Toutes les modifications peuvent être annulées avec les boutons <strong>Annuler</strong> et <strong>Rétablir</strong>.</p>
 <h2>Utiliser une note dans une conversation</h2>
-<p>Dans la zone de saisie, cliquez sur <strong>+</strong> puis <strong>Joindre des notes</strong>. L'agent lit la note en entier.</p>
+<p>Dans la zone de saisie, cliquez sur <strong>+</strong>, puis sur <strong>Attachments</strong> (pièces jointes) et <strong>Joindre une note</strong>. L'agent lit la note en entier.</p>
 <h2>Bon à savoir</h2>
 <ul>
 <li>Épinglez une note pour la retrouver dans la barre latérale.</li>
@@ -648,12 +647,12 @@ const P = [
 <p>Cliquez sur un élément pour l'ouvrir directement. Le son des notifications se choisit dans <span class="path">Paramètres › Notifications</span>, avec un bouton pour l'écouter.</p>` },
 
 { id: "connecteurs", group: "Avec votre équipe", title: "Connecteurs et messagerie",
-  lead: "Les connecteurs relient Legem aOS à vos outils : Google Drive, OneDrive et SharePoint pour vos documents, et votre messagerie avec l'outil LEGEM Mail. L'agent peut alors lire un document ou un e-mail sans que vous le téléchargiez.",
+  lead: "Les connecteurs relient Legem aOS à vos outils : Google Drive pour vos documents, et votre messagerie avec l'outil LEGEM Mail. L'agent peut alors lire un document ou un e-mail sans que vous le téléchargiez.",
   body: `
 <h2>Joindre un fichier depuis votre stockage en ligne</h2>
 <ol>
-<li>Cliquez sur <strong>+</strong> dans la zone de saisie.</li>
-<li>Choisissez Google Drive ou OneDrive.</li>
+<li>Cliquez sur <strong>+</strong> dans la zone de saisie, puis sur <strong>Attachments</strong> (pièces jointes).</li>
+<li>Choisissez <strong>Google Drive</strong>.</li>
 <li>La première fois, connectez votre compte. Sélectionnez ensuite les fichiers à joindre.</li>
 </ol>
 <p>Pour Google Drive, Legem aOS n'a accès qu'aux fichiers que vous choisissez, pas à tout votre Drive.</p>
@@ -685,7 +684,7 @@ const P = [
 <h2>Comparer deux versions d'un texte</h2>
 <ol>
 <li>Collez la version d'origine dans la zone de saisie.</li>
-<li>Cliquez sur <strong>+</strong> puis <strong>Comparer le texte</strong>, ou tapez <code>/compare</code>.</li>
+<li>Tapez <code>/compare</code> dans la zone de saisie.</li>
 <li>Collez la version révisée, par exemple celle proposée par l'agent, puis cliquez sur <strong>Comparer</strong>.</li>
 <li>Passez d'une modification à l'autre avec les flèches. Pour chacune, reprenez l'original, la révision, ou gardez les deux.</li>
 <li>Cliquez sur <strong>Utiliser dans le message</strong> pour reprendre le résultat.</li>
