@@ -228,7 +228,7 @@ td code, .page code { font-family: var(--f-mono); font-size: 13.5px; }
       <input id="q" type="search" placeholder="Rechercher dans le manuel" aria-label="Rechercher dans le manuel" autocomplete="off">
     </div>
     <ul class="toc" id="toc"></ul>
-    <div class="side-foot">Une question ? <span>contact@legem.africa</span><br>Legem Africa, Abidjan<br>Mise à jour : 09/11/2026</div>
+    <div class="side-foot">Une question ? <span>contact@legem.africa</span><br>Legem Africa, Abidjan<br>Mise à jour : 30/11/2026</div>
   </nav>
 
   <main class="main" id="main" tabindex="-1">
@@ -734,7 +734,7 @@ function render(id) {
   const p = P[i];
   const prev = P[i - 1], next = P[i + 1];
   page.innerHTML =
-    '<div class="crumb"><span>Fiche ' + pad(i) + ' · ' + p.group + '</span><span class="draft">Ébauche</span></div>' +
+    '<div class="crumb"><span>Fiche ' + pad(i) + ' · ' + p.group + '</span></div>' +
     '<h1>' + p.title + '</h1><p class="lead">' + p.lead + '</p>' + p.body +
     '<nav class="pager" aria-label="Fiches voisines">' +
       (prev ? '<a href="#' + prev.id + '"><small>Précédent</small><span>' + prev.title + '</span></a>' : '') +
