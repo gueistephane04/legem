@@ -167,6 +167,11 @@ td code, .page code { font-family: var(--f-mono); font-size: 13.5px; }
 .card strong { display: block; margin: 2px 0 4px; font-size: 15.5px; }
 .card span.d { font-size: 13.5px; color: var(--muted); line-height: 1.45; display: block; }
 
+.shot { margin: 18px 0 22px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; }
+.shot a { display: block; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { font-size: 13.5px; color: var(--muted); padding: 8px 12px; border-top: 1px solid var(--line); background: var(--surface); }
+
 .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); flex-wrap: wrap; }
 .pager a { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 2px; max-width: 48%; }
 .pager a.next { text-align: right; margin-left: auto; }
@@ -228,7 +233,7 @@ td code, .page code { font-family: var(--f-mono); font-size: 13.5px; }
       <input id="q" type="search" placeholder="Rechercher dans le manuel" aria-label="Rechercher dans le manuel" autocomplete="off">
     </div>
     <ul class="toc" id="toc"></ul>
-    <div class="side-foot">Une question ? <span>contact@legem.africa</span><br>Legem Africa, Abidjan<br>Mise à jour : 30/11/2026</div>
+    <div class="side-foot">Une question ? <span>contact@legem.africa</span><br>Legem Africa, Abidjan<br>Mise à jour : 01/12/2026</div>
   </nav>
 
   <main class="main" id="main" tabindex="-1">
@@ -289,17 +294,18 @@ const P = [
 </ol>
 <div class="note"><span class="label">Important</span><p>Conservez vos codes de secours ailleurs que sur votre téléphone. Chaque code ne sert qu'une fois et vous permet de vous connecter si vous perdez votre téléphone.</p></div>
 <h3>Changer de téléphone</h3>
-<p>Allez dans <span class="path">Paramètres › Compte › Authentification multifacteur</span>, puis choisissez <strong>Gérer</strong>. Vous pouvez remplacer l'application d'authentification ou générer de nouveaux codes de secours. Ces deux actions vous déconnectent de tous vos appareils.</p>
+<p>Allez dans <span class="path">Réglages › Compte › Authentification multifacteur</span>, puis choisissez <strong>Gérer</strong>. Vous pouvez remplacer l'application d'authentification ou générer de nouveaux codes de secours. Ces deux actions vous déconnectent de tous vos appareils.</p>
 <h3>Téléphone et codes de secours perdus</h3>
 <p>Écrivez à <span class="path">contact@legem.africa</span>. Après vérification de votre identité, l'équipe vous envoie un code de récupération à usage unique, valable 30 minutes.</p>
 <h2>Découvrir l'écran</h2>
+<figure class="shot"><a href="captures/02-accueil.jpg" target="_blank" rel="noopener"><img src="captures/02-accueil.jpg" width="1536" height="639" loading="lazy" alt="Écran d'accueil de Legem aOS"></a><figcaption>L'écran d'accueil : la barre latérale à gauche, la zone de saisie au centre.</figcaption></figure>
 <div class="table-wrap"><table>
 <thead><tr><th>Zone</th><th>Ce que vous y trouvez</th></tr></thead>
 <tbody>
 <tr><td>Barre latérale, en haut</td><td>Nouvelle conversation et recherche.</td></tr>
 <tr><td>Barre latérale, au milieu</td><td>Vos dossiers, vos conversations récentes, vos notes et vos canaux.</td></tr>
 <tr><td>Boîte de réception : icône de cloche, en haut de la barre latérale</td><td>Commentaires, mentions, réponses, automatisations en échec et événements à venir, avec le nombre de non-lus.</td></tr>
-<tr><td>Menu utilisateur, en bas à gauche</td><td>Calendrier, Automatisations, Paramètres et déconnexion.</td></tr>
+<tr><td>Menu utilisateur, en bas à gauche</td><td>Notes, Calendrier, Automatisations, Réglages et déconnexion.</td></tr>
 <tr><td>Zone de saisie</td><td>Votre message, le bouton <strong>+</strong> pour joindre des fichiers, des notes ou une autre conversation.</td></tr>
 <tr><td>Menu du modèle, à côté de la zone de saisie</td><td><strong>Contrôles</strong> : fichiers de la conversation, instructions et paramètres.</td></tr>
 <tr><td>Bouton Onglets, en haut de la conversation</td><td>L'espace à onglets : documents produits par l'agent, aperçus, commentaires et chats latéraux. Sur grand écran, la conversation devient le premier onglet.</td></tr>
@@ -317,7 +323,8 @@ const P = [
 <tr><td>Mettre en pause</td><td>Pause</td></tr>
 <tr><td>Annuler / Rétablir</td><td>Undo / Redo</td></tr>
 </tbody></table></div>
-<p>Ils seront traduits dans une prochaine mise à jour de la plateforme.</p></div>` },
+<p>Ils seront traduits dans une prochaine mise à jour de la plateforme.</p></div>
+<figure class="shot"><a href="captures/02b-menu-utilisateur.jpg" target="_blank" rel="noopener"><img src="captures/02b-menu-utilisateur.jpg" width="620" height="259" loading="lazy" alt="Menu utilisateur"></a><figcaption>Le menu utilisateur, en bas à gauche.</figcaption></figure>` },
 
 { id: "transfert", group: "Bien démarrer", title: "Votre compte a été transféré",
   lead: "Si vous utilisiez déjà Legem ou Legem-Fisc et que Legem Africa vous a annoncé le transfert de votre compte, vous retrouvez vos conversations dans Legem aOS, avec les mêmes identifiants.",
@@ -358,6 +365,8 @@ const P = [
 <div class="prompt"><span class="label">Exemple</span>Prépare un tableau de calcul de l'impôt sur les bénéfices pour une entreprise ivoirienne avec les données suivantes : [vos chiffres]. Indique les textes appliqués.</div>
 <h2>Ce que contient une réponse</h2>
 <p>Pour une question de droit ou de fiscalité, l'agent répond d'abord sur le fond, puis présente les textes et les décisions qui fondent sa réponse. Il termine par une rubrique <strong>Sources</strong>, une rubrique <strong>Limites</strong> quand il y en a, et un court avertissement. S'il lui manque une information pour conclure, il la demande dans <strong>Questions à préciser</strong>.</p>
+<figure class="shot"><a href="captures/04-reponse-renvois.jpg" target="_blank" rel="noopener"><img src="captures/04-reponse-renvois.jpg" width="920" height="515" loading="lazy" alt="Réponse de l'agent avec ses renvois"></a><figcaption>Une réponse : chaque affirmation est suivie d'un renvoi vers l'article cité.</figcaption></figure>
+<figure class="shot"><a href="captures/05-fin-reponse.jpg" target="_blank" rel="noopener"><img src="captures/05-fin-reponse.jpg" width="920" height="460" loading="lazy" alt="Fin d'une réponse"></a><figcaption>La fin d'une réponse : Sources, Limites, avertissement, puis les icônes d'action.</figcaption></figure>
 <p>Chaque affirmation tirée d'un texte est suivie d'un renvoi cliquable qui ouvre l'article ou la décision. Voir la fiche <a href="#sources">Vérifier les sources</a>.</p>
 <h3>Quand deux lectures sont possibles</h3>
 <p>Si le point qui commande la solution admet deux lectures sérieuses, l'agent les expose sous les titres <strong>Interprétation extensive</strong> et <strong>Interprétation restrictive</strong>, avec les arguments et les fondements de chacune, y compris ceux qui vous sont défavorables. Il indique ensuite la position qu'il retient. Quand le texte est clair ou la jurisprudence constante, cette rubrique n'apparaît pas.</p>
@@ -382,6 +391,7 @@ const P = [
 <li><strong>Exporter la conversation (.json)</strong>, pour en garder une copie complète.</li>
 </ul>
 <p>Le fichier exporté contient vos échanges tels quels : rangez-le avec les mêmes précautions que les pièces du dossier.</p>
+<figure class="shot"><a href="captures/09-telecharger.jpg" target="_blank" rel="noopener"><img src="captures/09-telecharger.jpg" width="900" height="310" loading="lazy" alt="Menu Télécharger d'une conversation"></a><figcaption>Le menu ⋯ d'une conversation, puis Télécharger.</figcaption></figure>
 <h2>Les raccourcis de la zone de saisie</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Tapez</th><th>Pour</th></tr></thead>
@@ -394,8 +404,9 @@ const P = [
 <tr><td><code>/compare</code></td><td>Comparer deux versions d'un texte.</td></tr>
 <tr><td><code>/compact</code></td><td>Résumer les échanges les plus anciens d'une longue conversation, pour pouvoir la poursuivre.</td></tr>
 <tr><td><code>/fork</code></td><td>Dupliquer la conversation en cours dans une nouvelle conversation.</td></tr>
-<tr><td><code>/settings</code></td><td>Ouvrir les paramètres.</td></tr>
+<tr><td><code>/settings</code></td><td>Ouvrir les réglages.</td></tr>
 </tbody></table></div>
+<figure class="shot"><a href="captures/10-commandes.jpg" target="_blank" rel="noopener"><img src="captures/10-commandes.jpg" width="920" height="250" loading="lazy" alt="Liste des commandes"></a><figcaption>La liste qui s'ouvre quand vous tapez / dans la zone de saisie.</figcaption></figure>
 <h2>Conversations temporaires</h2>
 <p>Une conversation temporaire n'est pas enregistrée dans votre historique. Elle est utile pour une question ponctuelle que vous ne souhaitez pas conserver. Tapez <code>/temporary</code> avant d'envoyer votre premier message.</p>
 <h2>Chat latéral</h2>
@@ -421,6 +432,8 @@ const P = [
 <li>Une étiquette suivie de <strong>+2</strong>, <strong>+3</strong>… regroupe plusieurs extraits cités ensemble.</li>
 <li>Le bouton placé sous la réponse, par exemple <strong>12 Sources</strong>, liste tous les extraits utilisés.</li>
 </ul>
+<figure class="shot"><a href="captures/06-renvoi-ouvert.jpg" target="_blank" rel="noopener"><img src="captures/06-renvoi-ouvert.jpg" width="930" height="360" loading="lazy" alt="Fenêtre ouverte par un renvoi"></a><figcaption>Un clic sur un renvoi ouvre le texte de l'article.</figcaption></figure>
+<figure class="shot"><a href="captures/07-liste-sources.jpg" target="_blank" rel="noopener"><img src="captures/07-liste-sources.jpg" width="920" height="265" loading="lazy" alt="Liste des sources d'une réponse"></a><figcaption>Le bouton « Sources », sous la réponse, liste tous les extraits utilisés.</figcaption></figure>
 <div class="note"><span class="label">Fenêtre « Référence non vérifiée »</span><p>Elle signale que l'agent a cité un extrait qu'il n'a pas consulté pendant cette réponse. Ne reprenez pas l'affirmation sans l'avoir vérifiée sur le texte officiel, ou reposez la question dans une nouvelle conversation.</p></div>
 <h2>Jurisprudence : les décisions pour et contre</h2>
 <p>Sur une question qui commande la solution, l'agent interroge la jurisprudence sous plusieurs angles : les faits, la règle, la thèse contraire à la vôtre et, quand tout dépend d'un fait à prouver, la charge et les moyens de preuve. Il cite une décision défavorable dès qu'elle est pertinente.</p>
@@ -444,6 +457,7 @@ const P = [
 <li>Attendez la fin du traitement du fichier.</li>
 <li>Écrivez votre demande et envoyez.</li>
 </ol>
+<figure class="shot"><a href="captures/12-menu-plus.jpg" target="_blank" rel="noopener"><img src="captures/12-menu-plus.jpg" width="920" height="300" loading="lazy" alt="Menu + de la zone de saisie"></a><figcaption>Le menu + de la zone de saisie.</figcaption></figure>
 <div class="prompt"><span class="label">Exemple</span>Voici un contrat de bail commercial. Relève les clauses défavorables au preneur au regard de l'Acte uniforme OHADA portant sur le droit commercial général, et propose une rédaction alternative pour chacune.</div>
 <h2>Document entier ou recherche ciblée</h2>
 <p>Les documents courts, jusqu'à une quinzaine de pages environ, sont lus en entier automatiquement. Pour un document plus long, cliquez sur le fichier joint pour choisir comment l'agent le lit :</p>
@@ -451,9 +465,10 @@ const P = [
 <li><strong>Document entier</strong> (à l'écran : « Utilisation du document entier ») : l'agent lit tout le document. À privilégier pour un contrat ou un acte à analyser en détail.</li>
 <li><strong>Recherche ciblée</strong> (à l'écran : « Utilisation de la récupération ciblée ») : l'agent ne lit que les passages utiles. Adapté à un gros document dont vous cherchez un point précis.</li>
 </ul>
-<p>Le mode utilisé par défaut se règle dans <span class="path">Paramètres › Interface</span>, rubrique Fichiers.</p>
+<p>Le mode utilisé par défaut se règle dans <span class="path">Réglages › Interface</span>, rubrique Fichiers.</p>
 <h2>Faire créer ou modifier un document</h2>
 <p>Demandez simplement le document voulu : un projet de statuts en Word, une simulation fiscale en Excel, une présentation pour un client en PowerPoint. L'agent produit le fichier et l'ouvre dans un onglet à côté de la conversation. Vous téléchargez ensuite le fichier d'un clic.</p>
+<figure class="shot"><a href="captures/16-document-word-apercu.jpg" target="_blank" rel="noopener"><img src="captures/16-document-word-apercu.jpg" width="1536" height="639" loading="lazy" alt="Document Word produit par l'agent et son aperçu"></a><figcaption>Un document Word produit par l'agent, avec son aperçu à côté de la conversation.</figcaption></figure>
 <h2>Voir le document et la conversation côte à côte</h2>
 <p>Sur grand écran, le bouton <strong>Écran partagé</strong> divise l'espace en deux volets réglables : le document d'un côté, la conversation de l'autre. Vous pouvez aussi faire glisser un onglet vers un bord de l'écran.</p>
 <p>Les onglets ouverts sont conservés pour chaque conversation. Vous les retrouvez en la rouvrant, même sur un autre appareil.</p>
@@ -466,8 +481,9 @@ const P = [
 <h2>Créer un dossier</h2>
 <ol>
 <li>Dans la barre latérale, cliquez sur <strong>+</strong> à côté de la section Dossiers.</li>
-<li>Choisissez <strong>Nouveau dossier</strong>, donnez-lui un nom, puis enregistrez.</li>
+<li>Dans la fenêtre <strong>Créer un dossier</strong>, donnez-lui un nom, puis cliquez sur <strong>Enregistrer</strong>.</li>
 </ol>
+<figure class="shot"><a href="captures/17-creer-dossier.jpg" target="_blank" rel="noopener"><img src="captures/17-creer-dossier.jpg" width="690" height="435" loading="lazy" alt="Fenêtre Créer un dossier"></a><figcaption>La fenêtre « Créer un dossier », rubrique « Avancé » dépliée.</figcaption></figure>
 <p>Pour créer un sous-dossier, ouvrez le menu <strong>⋯</strong> du dossier et choisissez <strong>Créer un dossier</strong>. Exemple : un dossier par client, puis un sous-dossier par affaire.</p>
 <h2>Ranger une conversation</h2>
 <ul>
@@ -478,8 +494,8 @@ const P = [
 <p>Ouvrez le menu <strong>⋯</strong> du dossier, puis <strong>Modifier</strong>. Vous pouvez y définir :</p>
 <ul>
 <li><strong>Une description</strong> : l'objet du dossier, affiché sur sa page.</li>
-<li><strong>Des instructions</strong> : elles s'appliquent à chaque nouvelle conversation du dossier.</li>
-<li><strong>Des documents</strong> : les pièces du dossier, que l'agent consulte dans chaque conversation.</li>
+<li><strong>Des instructions</strong> (rubrique « Avancé », champ « Prompt système ») : elles s'appliquent à chaque nouvelle conversation du dossier.</li>
+<li><strong>Des documents</strong> (champ « Connaissances ») : les pièces du dossier, que l'agent consulte dans chaque conversation.</li>
 </ul>
 <div class="prompt"><span class="label">Exemple d'instructions de dossier</span>Client : société de transport, SA avec conseil d'administration. Les réponses concernent ce client. Signale systématiquement les obligations déclaratives et leurs délais.</div>
 <h2>Démarrer une conversation dans un dossier</h2>
@@ -487,7 +503,7 @@ const P = [
 <h2>Retrouver ses conversations</h2>
 <ul>
 <li><strong>Épingler</strong> une conversation importante pour la garder en haut.</li>
-<li><strong>Ajouter des étiquettes</strong>, par exemple « fiscal » ou « contentieux ».</li>
+<li><strong>Ajouter des étiquettes</strong> (« Tags », dans le menu <strong>⋯</strong> de l'onglet de la conversation), par exemple « fiscal » ou « contentieux ».</li>
 <li><strong>Archiver</strong> une conversation terminée pour alléger la barre latérale.</li>
 <li><strong>Marquer comme non lu</strong> pour garder un sujet en tête.</li>
 <li><strong>Renommer</strong> une conversation depuis son titre, en haut de la page. Le bouton étincelle propose un titre à partir de son contenu.</li>
@@ -501,6 +517,7 @@ const P = [
 <li>Ouvrez <strong>Notes</strong> dans la barre latérale.</li>
 <li>Créez une nouvelle note et rédigez avec la barre de mise en forme qui apparaît à la sélection du texte.</li>
 </ol>
+<figure class="shot"><a href="captures/19-notes.jpg" target="_blank" rel="noopener"><img src="captures/19-notes.jpg" width="1291" height="200" loading="lazy" alt="Page Notes"></a><figcaption>La page Notes et son bouton Créer.</figcaption></figure>
 <h2>Organiser une note en pages</h2>
 <p>Une note peut contenir plusieurs pages et sous-pages, par exemple une page par pièce ou par étape de la procédure. Les onglets de page permettent d'en ajouter, de les renommer, de les réordonner ou de les télécharger.</p>
 <h2>Améliorer un texte avec l'agent</h2>
@@ -521,10 +538,11 @@ const P = [
 <h2>Ajouter un souvenir</h2>
 <ul>
 <li>Dans une conversation, demandez-le simplement : « Retiens que je suis fiscaliste et que je préfère les réponses en tableau. »</li>
-<li>Ou ajoutez-le vous-même dans <span class="path">Paramètres › Personnalisation › Mémoire</span>.</li>
+<li>Ou ajoutez-le vous-même dans <span class="path">Réglages › Personnalisation › Mémoire</span>.</li>
 </ul>
 <h2>Consulter, modifier ou effacer</h2>
-<p>Tous vos souvenirs sont visibles dans <span class="path">Paramètres › Personnalisation › Mémoire</span>. Vous pouvez y modifier un souvenir, en supprimer un ou tout effacer.</p>
+<p>Tous vos souvenirs sont visibles dans <span class="path">Réglages › Personnalisation › Mémoire</span>. Vous pouvez y modifier un souvenir, en supprimer un ou tout effacer.</p>
+<figure class="shot"><a href="captures/20-memoire.jpg" target="_blank" rel="noopener"><img src="captures/20-memoire.jpg" width="1470" height="300" loading="lazy" alt="Réglages, Personnalisation, Mémoire"></a><figcaption>Réglages › Personnalisation › Mémoire.</figcaption></figure>
 <div class="note"><span class="label">Ce qu'il vaut mieux y mettre</span><ul>
 <li>Oui : votre métier, votre domaine, vos préférences de format et de ton.</li>
 <li>Non : des informations sur vos clients, des montants, des pièces de dossier. Placez-les plutôt dans le dossier concerné.</li>
@@ -555,14 +573,16 @@ const P = [
   lead: "Le calendrier garde vos échéances, audiences et rendez-vous, avec un rappel avant chaque événement. L'agent peut aussi créer des événements pour vous.",
   body: `
 <h2>Ouvrir le calendrier</h2>
-<p>Ouvrez le <strong>menu utilisateur</strong> en bas de la barre latérale, puis <strong>Calendrier</strong>. Deux calendriers existent d'office : <strong>Personnel</strong> pour vos événements, et <strong>Tâches planifiées</strong> qui affiche vos automatisations.</p>
+<p>Ouvrez le <strong>menu utilisateur</strong> en bas de la barre latérale, puis <strong>Calendrier</strong>. Deux calendriers existent d'office : <strong>Personnel</strong> (« Personal » à l'écran) pour vos événements, et <strong>Tâches planifiées</strong> qui affiche vos automatisations.</p>
+<figure class="shot"><a href="captures/21-calendrier.jpg" target="_blank" rel="noopener"><img src="captures/21-calendrier.jpg" width="1536" height="639" loading="lazy" alt="Calendrier en vue mensuelle"></a><figcaption>Le calendrier en vue mensuelle.</figcaption></figure>
 <h2>Créer un événement</h2>
 <ol>
-<li>Cliquez sur <strong>Nouvel événement</strong>, ou directement sur un jour du calendrier.</li>
+<li>Cliquez sur <strong>Créer</strong>, ou directement sur un jour du calendrier.</li>
 <li>Renseignez le titre, la date et l'heure, le lieu si besoin et la description.</li>
 <li>Choisissez la répétition : aucune, chaque jour, du lundi au vendredi, chaque semaine, chaque mois ou chaque année.</li>
 <li>Choisissez le rappel : aucun, à l'heure de l'événement, 5, 10, 15 ou 30 minutes avant, ou une heure avant. Par défaut, il sonne 10 minutes avant.</li>
 </ol>
+<figure class="shot"><a href="captures/22-nouvel-evenement.jpg" target="_blank" rel="noopener"><img src="captures/22-nouvel-evenement.jpg" width="690" height="465" loading="lazy" alt="Fenêtre de création d'un événement"></a><figcaption>La fenêtre de création d'un événement.</figcaption></figure>
 <h2>Demander à l'agent</h2>
 <div class="prompt"><span class="label">Exemple</span>Ajoute à mon calendrier l'audience du dossier Kouassi le 18/11/2026 à 9h, avec un rappel une heure avant.</div>
 <div class="prompt"><span class="label">Exemple</span>Qu'est-ce que j'ai dans mon calendrier cette semaine ?</div>
@@ -588,7 +608,7 @@ const P = [
 <li><strong>Exécuter maintenant</strong> pour tester sans attendre la prochaine échéance.</li>
 <li><strong>Mettre en pause</strong> puis reprendre, sans rien supprimer.</li>
 <li>Consulter l'<strong>historique</strong> et ouvrir la conversation de chaque exécution.</li>
-<li>Les exécutions en échec apparaissent dans votre boîte de réception. Vous pouvez aussi recevoir une notification via <span class="path">Paramètres › Notifications</span>.</li>
+<li>Les exécutions en échec apparaissent dans votre boîte de réception. Vous pouvez aussi recevoir une notification via <span class="path">Réglages › Notifications</span>.</li>
 </ul>
 <p>Vos automatisations sont privées : personne d'autre ne peut les voir ni les lancer.</p>` },
 
@@ -601,6 +621,7 @@ const P = [
 <li>Choisissez qui peut y accéder : des personnes ou des groupes précis. Un nouveau lien est privé tant que vous n'avez ajouté personne.</li>
 <li>Choisissez le mode de partage, puis copiez le lien.</li>
 </ol>
+<figure class="shot"><a href="captures/23-partager.jpg" target="_blank" rel="noopener"><img src="captures/23-partager.jpg" width="690" height="310" loading="lazy" alt="Fenêtre de partage d'une conversation"></a><figcaption>La fenêtre de partage : le lien reste privé tant que vous n'avez ajouté personne.</figcaption></figure>
 <div class="table-wrap"><table>
 <thead><tr><th>Mode</th><th>Ce que voit la personne</th></tr></thead>
 <tbody>
@@ -644,7 +665,8 @@ const P = [
 <li>les automatisations en échec ;</li>
 <li>les événements à venir de votre calendrier.</li>
 </ul>
-<p>Cliquez sur un élément pour l'ouvrir directement. Le son des notifications se choisit dans <span class="path">Paramètres › Notifications</span>, avec un bouton pour l'écouter.</p>` },
+<figure class="shot"><a href="captures/25-boite-reception.jpg" target="_blank" rel="noopener"><img src="captures/25-boite-reception.jpg" width="700" height="240" loading="lazy" alt="Boîte de réception"></a><figcaption>La boîte de réception, ouverte par l'icône de cloche.</figcaption></figure>
+<p>Cliquez sur un élément pour l'ouvrir directement. Le son des notifications se choisit dans <span class="path">Réglages › Notifications</span>, avec un bouton pour l'écouter.</p>` },
 
 { id: "connecteurs", group: "Avec votre équipe", title: "Connecteurs et messagerie",
   lead: "Les connecteurs relient Legem aOS à vos outils : Google Drive pour vos documents, et votre messagerie avec l'outil LEGEM Mail. L'agent peut alors lire un document ou un e-mail sans que vous le téléchargiez.",
@@ -655,15 +677,17 @@ const P = [
 <li>Choisissez <strong>Google Drive</strong>.</li>
 <li>La première fois, connectez votre compte. Sélectionnez ensuite les fichiers à joindre.</li>
 </ol>
+<figure class="shot"><a href="captures/13-attachments.jpg" target="_blank" rel="noopener"><img src="captures/13-attachments.jpg" width="920" height="365" loading="lazy" alt="Sous-menu Attachments"></a><figcaption>Le sous-menu « Attachments » du menu +.</figcaption></figure>
 <p>Pour Google Drive, Legem aOS n'a accès qu'aux fichiers que vous choisissez, pas à tout votre Drive.</p>
 <h2>Votre messagerie avec LEGEM Mail</h2>
 <p>L'outil LEGEM Mail permet à l'agent de chercher et de lire vos e-mails, d'en enregistrer les pièces jointes, de préparer vos réponses et, avec votre accord, de les envoyer.</p>
 <h3>Le configurer une fois</h3>
 <ol>
 <li>Dans une conversation, cliquez sur <strong>+</strong> à gauche de la zone de saisie, puis sur <strong>Outils</strong>.</li>
-<li>Au bout de la ligne <strong>LEGEM Mail</strong>, cliquez sur la roue dentée.</li>
+<li>Au bout de la ligne <strong>LEGEM Mail</strong>, cliquez sur l'icône de réglages.</li>
 <li>Choisissez votre fournisseur de messagerie, puis saisissez votre adresse et un <strong>mot de passe d'application</strong>, créé dans les réglages de sécurité de votre messagerie. N'utilisez pas votre mot de passe habituel.</li>
 </ol>
+<figure class="shot"><a href="captures/26-outils.jpg" target="_blank" rel="noopener"><img src="captures/26-outils.jpg" width="920" height="300" loading="lazy" alt="Sous-menu Outils"></a><figcaption>Le sous-menu « Outils » : LEGEM Mail et LEGEM Anonymisation, avec leur icône de réglages.</figcaption></figure>
 <p>Ces réglages sont personnels et le mot de passe reste masqué.</p>
 <h3>L'utiliser</h3>
 <div class="prompt"><span class="label">Exemple</span>Montre-moi mes 5 derniers mails non lus.</div>
@@ -745,7 +769,8 @@ const P = [
 <tr><td><kbd>Maj</kbd> + <kbd>Entrée</kbd></td><td>Aller à la ligne sans envoyer.</td></tr>
 <tr><td><kbd>Échap</kbd></td><td>Retirer les options sélectionnées dans la zone de saisie.</td></tr>
 </tbody></table></div>
-<p>Tous les raccourcis se consultent et se modifient dans <span class="path">Paramètres › Clavier</span>.</p>
+<p>Tous les raccourcis se consultent et se modifient dans <span class="path">Réglages › Raccourcis</span>.</p>
+<figure class="shot"><a href="captures/20a-reglages.jpg" target="_blank" rel="noopener"><img src="captures/20a-reglages.jpg" width="870" height="470" loading="lazy" alt="Fenêtre des réglages"></a><figcaption>La fenêtre des réglages.</figcaption></figure>
 <h2>Sur téléphone et tablette</h2>
 <ul>
 <li>Sur tablette, les fils des canaux, les pages des notes et l'aperçu de la recherche s'ouvrent à côté du contenu.</li>
